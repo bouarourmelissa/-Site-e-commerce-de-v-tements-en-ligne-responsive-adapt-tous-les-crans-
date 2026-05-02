@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,500;0,600;0,700;1,300&display=swap');
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-padding-top: 2rem;
+    scroll-behavior: smooth;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    font-family:monospace;
+}
+header{
+    position:fixed;
+    padding: 15px 10%;
+    width: 100%;
+    z-index: 1;
+    display: flex;
+    justify-content : space-evenly;
+    align-items: center;
+}
+header.sticky{
+    background: #f7e9e9;
+    padding: 15px 10%;
+    box-shadow: 2px 2px 10px rgb(0 0 0 / 10%);
+}
+.logo{    /*Le nom du magasin*/
+    color:#000000;
+    font-weight: 400;
+    font-size: 2em;
+    text-decoration: none;
+}
+.logo span{ 
+    color:orange;
+}
+.navbar{    /*A propos des liens */
+    display: flex;  /*Mettre les liens sur une meme ligne*/
+    position: relative; /**/
+}
+.navbar li{
+    list-style:none;  /*Lever les boutons de li*/
+}
+.navbar a{  /*Pour les liens*/
+    color:rgb(0, 0, 0);
+    text-decoration:none;
+    margin-left:30px;  /*Créer un petit peu d'éspace entre les éléments*/
+    font-weight:700;
+}
+.navbar a:hover{
+    color:#EE1C47;
+    letter-spacing: 0.5px;
+    border-bottom:2px solid #EE1C47 ; /* Souligner le lien lors du clique*/
+    transform: translateY(-10px);
+}
+
+h1{
+    font-weight: 600;
+    color: rgb(218, 238, 255);
+    text-align: center;
+ }
+ form{
+     padding: 75px 50px;
+     box-shadow: 5px 15px 50px rgba(0,0,0,0.8);
+     max-width: 500px;
+     margin-top: 50px;
+     justify-content: center;
+     align-items: center;
+     margin-left: 27%;
+ }
+ h3{
+     font-size: 30px;
+     margin-bottom: 20px;
+     font-weight: 800;
+     text-align: center;
+ }
+ input,
+ .input textarea{
+     width: 100%;
+     border: 1px solid #343232;
+     padding: 10px;
+     outline: none;
+     font-size: 16px;
+     font-weight: 300;
+     resize: none;
+     font-family: 'Courier New', Courier, monospace;
+ }
+ .envoyer{
+     font-size: 1em;
+     font-weight: 700;
+     color: #ffff;
+     background-color: #c4ad95;
+     text-transform:uppercase;
+     transition: 0.5s;
+     max-width: 120px; 
+     padding: 10px 20px;
+     display: inline-block;
+     margin-top: 20px;
+     margin-left: 10px;  
+ }
+ .envoyer:hover{
+     transform: translateY(-10px); 
+ }
